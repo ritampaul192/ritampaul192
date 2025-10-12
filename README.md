@@ -129,6 +129,39 @@ A legal-tech platform designed to provide quick information on IPC sections, bai
 - A personal showcase of my skills, projects, and journey as a developer.
 
 ---
+## 📘 LeetCode Solutions Repository
+
+> A dedicated repository containing my **LeetCode problem solutions** with explanations, code optimization, and categorized problem sets.
+
+### 🔗 **Repo Link:** [LeetCode-Solutions](https://github.com/ritampaul192/LeetCode-Solutions)
+
+### ✨ Features:
+- 🧠 **Structured by Topic:** Arrays, Strings, Linked Lists, Recursion, DP, and more  
+- 📝 **Clean, Commented Code:** Written in C++ and Python for clarity  
+- ⚡ **Optimized Approaches:** Focused on time and space efficiency  
+- 📊 **Consistent Updates:** Solutions added weekly as part of my DSA learning journey  
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Structures-1abc9c?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Algorithms-f1c40f?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Problem%20Solving-e67e22?style=for-the-badge&logo=leetcode&logoColor=white" />
+</p>
+
+---
+
+## 🧩 LeetCode Progress
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/ritam086?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritampaul192&repo=LeetCode-Solutions&layout=compact&theme=github_dark&hide_border=true&custom_title=Languages%20Used%20in%20LeetCode%20Solutions" />
+</p>
+
+> 🚀 I regularly practice DSA problems on **LeetCode**, focusing on improving my problem-solving speed and mastery of algorithms & data structures.
+
+---
 
 ### 📊 GitHub Stats
 
