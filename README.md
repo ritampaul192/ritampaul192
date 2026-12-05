@@ -126,8 +126,7 @@ A legal-tech platform designed to provide quick information on IPC sections, bai
 ---
 
 ### 🗃️ **Portfolio Website** (Coming Soon)
-- A personal showcase of my skills, projects, and journey as a developer.
-
+- [PORTFOLIO](https://portfolio-gules-eta-rt75b3pwhf.vercel.app/)
 ---
 ## 📘 LeetCode Solutions Repository
 
