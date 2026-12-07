@@ -187,7 +187,7 @@ Whether I'm leading **Byte Bandits** at national hackathons or crafting interact
 ## 🧩 LeetCode Progress
 
 <p align="center">
-  <a href="https://leetcode.com/u/ritam086/"><img src="https://leetcard.jacoblin.cool/ritam086?theme=dark&amp;ext=heatmap" alt="LeetCode Stats" /></a>
+  <a href="https://leetcode.com/u/ritamp192/"><img src="https://leetcard.jacoblin.cool/ritamp192?theme=dark&amp;ext=heatmap" alt="LeetCode Stats" /></a>
 </p>
 
 ---
